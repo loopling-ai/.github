@@ -1,11 +1,26 @@
 ## loopling
 
-Video models by API, billed by the second. One key, one endpoint, every model below.
-And [Studio 1](https://loopling.ai/studio-1), which takes one brief and returns the finished film.
+**Video models make shots. Studio 1 makes the film.**
+One API key for both: the finished film from one brief, or any video model below by the second.
 
 [Get a key](https://loopling.ai/developers/keys) · [Docs](https://loopling.ai/developers/docs) · [Prices](https://loopling.ai/developers/pricing) · [Models as JSON](https://loopling.ai/v1/models) · [llms.txt](https://loopling.ai/llms.txt)
 
-### Every model, per second
+### Studio 1: one brief in, the finished film back
+
+<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
+
+**Crossing** · 5:16 · 18 scenes · no words spoken. Script, every shot, voiceover, music and edit in one API call, from 5 seconds to 15 minutes.
+
+```bash
+curl https://loopling.ai/v1/films \
+  -H "Authorization: Bearer $LOOPLING_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"brief": "Your wish, in your own words.", "seconds": 90, "aspect_ratio": "16:9"}'
+```
+
+[Watch the films](https://loopling.ai/studio-1) · [Code and examples](https://github.com/loopling-ai/ai-film-generator-api) · [Full guide](https://loopling.ai/developers/docs/films)
+
+### Video models, per second
 
 <!-- prices:start table models=all -->
 | Model | `model` | 480p | 720p | 1080p | 4K | Length |
@@ -24,7 +39,7 @@ US dollars per second of video, pay as you go, audio included. From [`/v1/models
 
 Billed per delivered second, rounded up to the cent once per clip. A failed generation costs nothing. Credit never expires.
 
-### One call
+### One clip
 
 ```bash
 curl https://loopling.ai/v1/video/generations \
@@ -45,11 +60,11 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 
 | Repository | What it is |
 | --- | --- |
+| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1: one brief in, the finished film back |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0 by API: curl, Python and Node |
 | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s, from text or frames |
 | [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
-| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1: one brief in, the finished film back |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for Seedance, HappyWan and MAGI-2 |
 
 loopling is an independent API provider, not affiliated with the models' makers.
