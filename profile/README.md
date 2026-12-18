@@ -27,7 +27,9 @@ curl https://loopling.ai/v1/films \
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | Seedance 2.5 | `seedance-2.5` | $0.0791 | $0.1779 | $0.4378 | $0.7035 | 4–30 s |
 | Seedance 2.5 Flash | `seedance-2.5-flash` | $0.0517 | $0.1164 | – | – | 4–30 s |
-| Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | – | 4–15 s |
+| Seedance 2.6 | `seedance-2.6` | – | $0.1945 | $0.4790 | – | 4–30 s |
+| Seedance 2.6 Flash | `seedance-2.6-flash` | – | $0.0781 | $0.1571 | – | 4–30 s |
+| Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | $0.5987 | 4–15 s |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 | $0.0931 | – | – | 4–15 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | 4–15 s |
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | 4–30 s |
@@ -62,6 +64,7 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | Repository | What it is |
 | --- | --- |
 | [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1: one brief in, the finished film back |
+| [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video at 720p or 1080p, extend and edit |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0: text, frames or references to video, up to 4K |
 | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
 | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
