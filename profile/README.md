@@ -62,10 +62,13 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | Repository | What it is |
 | --- | --- |
 | [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1: one brief in, the finished film back |
-| [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0 by API: curl, Python and Node |
-| [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s, from text or frames |
-| [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
+| [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0: text, frames or references to video, up to 4K |
+| [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
+| [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
-| [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for Seedance, HappyWan and MAGI-2 |
+| [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
+| [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every model above |
+
+Each model repository has the price per second, what the model takes, and a quickstart in curl, Python and Node.
 
 loopling is an independent API provider, not affiliated with the models' makers.
