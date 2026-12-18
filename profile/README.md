@@ -33,8 +33,9 @@ curl https://loopling.ai/v1/films \
 | MAGI-2 | `magi-2` | – | – | $0.0616 | – | 4–30 s |
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | 2–45 s |
 | Kling 4.5 | `kling-4.5` | $0.0377 | – | $0.1516 | – | 3–45 s |
+| Muse Video 2 | `muse-video-2` | – | $0.0616 | – | – | 4–30 s |
 
-US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 16, 2026.
+US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 18, 2026.
 <!-- prices:end -->
 
 Billed per delivered second, rounded up to the cent once per clip. A failed generation costs nothing. Credit never expires.
