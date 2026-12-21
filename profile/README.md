@@ -27,6 +27,7 @@ curl https://loopling.ai/v1/films \
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | Seedance 2.6 | `seedance-2.6` | – | $0.1945 | $0.4790 | $0.7783 | 4–30 s |
 | Seedance 2.6 Flash | `seedance-2.6-flash` | – | $0.0781 | $0.1571 | – | 4–30 s |
+| Gemini Omni 1.2 Flash | `omni-1.2-flash` | – | $0.0535 | $0.0802 | $0.1605 | 3–15 s |
 | Muse Video 2 | `muse-video-2` | – | $0.0616 | – | – | 4–30 s |
 | Kling 4.5 | `kling-4.5` | $0.0377 | – | $0.1516 | – | 3–45 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | 4–15 s |
@@ -37,7 +38,7 @@ curl https://loopling.ai/v1/films \
 | Seedance 2.0 | `seedance-2.0` | $0.0541 | $0.1164 | $0.2881 | $0.5987 | 4–15 s |
 | Seedance 2.0 Fast | `seedance-2.0-fast` | $0.0433 | $0.0931 | – | – | 4–15 s |
 
-US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 20, 2026.
+US dollars per second of video, pay as you go, audio included. From [`/v1/models`](https://loopling.ai/v1/models), read on December 21, 2026.
 <!-- prices:end -->
 
 Billed per delivered second, rounded up to the cent once per clip. A failed generation costs nothing. Credit never expires.
