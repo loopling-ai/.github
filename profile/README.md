@@ -72,7 +72,8 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
 | [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every model above |
+| [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one 1K or 2K image |
 
-Each model repository has the price per second, what the model takes, and a quickstart in curl, Python and Node.
+Each model repository has the price per second or per image, what the model takes, and a quickstart in curl, Python and Node.
 
 loopling is an independent API provider, not affiliated with the models' makers.
