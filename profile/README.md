@@ -1,13 +1,13 @@
 ## loopling
 
-**Video models make shots. Studio 1 makes the film.**
+**Video models make shots. Studio 1.1 makes the film.**
 One API key for both: the finished film from one brief, or any video model below by the second.
 
 [Get a key](https://loopling.ai/developers/keys) · [Docs](https://loopling.ai/developers/docs) · [Prices](https://loopling.ai/developers/pricing) · [Models as JSON](https://loopling.ai/v1/models) · [llms.txt](https://loopling.ai/llms.txt)
 
-### Studio 1: one brief in, the finished film back
+### Studio 1.1: one brief in, the finished film back
 
-<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1 from one brief"></a>
+<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1.1 from one brief"></a>
 
 **Crossing** · 5:16 · 18 scenes · no words spoken. Script, every shot, voiceover, music and edit in one API call, from 5 seconds to 15 minutes.
 
@@ -66,7 +66,7 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 
 | Repository | What it is |
 | --- | --- |
-| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1: one brief in, the finished film back |
+| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1.1: one brief in, the finished film back |
 | [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) | PixVerse V7: up to 60 s and 2K, from text, a first frame or up to 40 references |
 | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video at 720p or 1080p, extend and edit |
