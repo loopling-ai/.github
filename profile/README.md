@@ -9,7 +9,7 @@ One API key for both: the finished film from one brief, or any video model below
 
 <a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1.1 from one brief"></a>
 
-**Crossing** · 5:16 · 18 scenes · no words spoken. Script, every shot, voiceover, music and edit in one API call, from 5 seconds to 15 minutes.
+**Crossing** · 5:16 · 18 scenes · no words spoken. Script, every shot, voiceover, music and edit in one API call, from 15 seconds to 40 minutes.
 
 ```bash
 curl https://loopling.ai/v1/films \
