@@ -20,6 +20,8 @@ curl https://loopling.ai/v1/films \
 
 [Watch the films](https://loopling.ai/studio-1) · [Code and examples](https://github.com/loopling-ai/ai-film-generator-api) · [Full guide](https://loopling.ai/developers/docs/films)
 
+**[AI Short Drama Maker](https://github.com/loopling-ai/ai-short-drama-maker).** A series from one file: read each episode's script, say yes, get the finished vertical video, with the same characters in every one.
+
 ### Video models, per second
 
 <!-- prices:start table models=all -->
