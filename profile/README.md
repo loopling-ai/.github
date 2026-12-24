@@ -69,16 +69,19 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | Repository | What it is |
 | --- | --- |
 | [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1.1: one brief in, the finished film back |
-| [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) | PixVerse V7: up to 60 s and 2K, from text, a first frame or up to 40 references |
-| [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
-| [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video at 720p or 1080p, extend and edit |
+| [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
+| [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
+| [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0: text, frames or references to video, up to 4K |
-| [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
-| [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
 | [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
-| [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every model above |
+| [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
+| [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
+| [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
+| [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) | PixVerse V7: up to 60 s and 2K, from text, a first frame or up to 40 references |
+| [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one 1K or 2K image |
+| [loopling-plugins](https://github.com/loopling-ai/loopling-plugins) | loopling inside other apps: Hermes Agent, OhMyGame, and any app that takes a remote MCP server |
 
 Each model repository has the price per second or per image, what the model takes, and a quickstart in curl, Python and Node.
 
