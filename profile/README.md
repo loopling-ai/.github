@@ -74,7 +74,8 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
-| [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5, 2.5 Flash and 2.0: text, frames or references to video, up to 4K |
+| [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5 and 2.5 Flash: text, frames or references to video, up to 30 s and 4K |
+| [seedance-2.0-api](https://github.com/loopling-ai/seedance-2.0-api) | Seedance 2.0, 2.0 Fast and 2.0 Mini, the lowest price per second of the family: up to 15 s, and 4K on 2.0 |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
 | [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
 | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
