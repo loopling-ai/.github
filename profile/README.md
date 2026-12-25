@@ -66,6 +66,8 @@ curl https://loopling.ai/v1/video/generations \
 
 The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` until it reads `succeeded`, then download the MP4. A key needs one completed top-up: [Quickstart](https://loopling.ai/developers/docs/quickstart).
 
+Code for OpenAI's video API or OpenRouter's runs here too. Change the address, the key and the model: [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api).
+
 ### Repositories
 
 | Repository | What it is |
@@ -82,6 +84,7 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
 | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
 | [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) | PixVerse V7: up to 60 s and 2K, from text, a first frame or up to 40 references |
+| [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api) | Code written for OpenAI's video API or OpenRouter's: three lines change, and it runs on any video model above |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one 1K or 2K image |
 | [loopling-plugins](https://github.com/loopling-ai/loopling-plugins) | loopling inside other apps: Hermes Agent, OhMyGame, and any app that takes a remote MCP server |
