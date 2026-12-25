@@ -87,6 +87,7 @@ Code for OpenAI's video API or OpenRouter's runs here too. Change the address, t
 | [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api) | Code written for OpenAI's video API or OpenRouter's: three lines change, and it runs on any video model above |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one 1K or 2K image |
+| [seedream-api](https://github.com/loopling-ai/seedream-api) | Seedream 5.5, 5.0 Pro, 5.0 Flash, 5.0 Lite and 4.5: ByteDance's image models, from a prompt or up to 10 images, up to 4K |
 | [loopling-plugins](https://github.com/loopling-ai/loopling-plugins) | loopling inside other apps: Hermes Agent, OhMyGame, and any app that takes a remote MCP server |
 
 Each model repository has the price per second or per image, what the model takes, and a quickstart in curl, Python and Node.
