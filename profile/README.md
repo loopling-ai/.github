@@ -1,13 +1,13 @@
 ## loopling
 
-**Video models make shots. Studio 1.1 makes the film.**
+**Video models make shots. loopling 1.1 makes the film.**
 One API key for both: the finished film from one brief, or any video model below by the second.
 
 [Get a key](https://loopling.ai/developers/keys) · [Docs](https://loopling.ai/developers/docs) · [Prices](https://loopling.ai/developers/pricing) · [Models as JSON](https://loopling.ai/v1/models) · [llms.txt](https://loopling.ai/llms.txt)
 
-### Studio 1.1: one brief in, the finished film back
+### loopling 1.1: one brief in, the finished film back
 
-<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by Studio 1.1 from one brief"></a>
+<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated film made by loopling 1.1 from one brief"></a>
 
 **Crossing** · 5:16 · 18 scenes · no words spoken. Script, every shot, voiceover, music and edit in one API call, from 15 seconds to 40 minutes.
 
@@ -68,7 +68,7 @@ The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` 
 
 | Repository | What it is |
 | --- | --- |
-| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | Studio 1.1: one brief in, the finished film back |
+| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | loopling 1.1: one brief in, the finished film back |
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
