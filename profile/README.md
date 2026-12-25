@@ -11,7 +11,7 @@ One API key for both: the finished film from one brief, or any video model below
 
 **Crossing** · 5:16 · 18 scenes · no lines of dialogue.
 
-One API call writes the script and makes every shot, the voiceover, the music and the edit: 15 seconds to 40 minutes, $0.45 a second.
+One API call writes the script and makes every shot, the voiceover, the music and the edit: 15 seconds to 40 minutes, $0.30 a second at 720p, $0.45 at 1080p.
 
 ```bash
 curl https://loopling.ai/v1/films \
