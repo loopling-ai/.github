@@ -13,6 +13,10 @@ One API key for both: the finished film from your script or a brief, or any vide
 
 One API call writes the script and makes every shot, the voiceover, the music and the edit: 15 seconds to 40 minutes, $0.30 a second at 720p, $0.45 at 1080p.
 
+**From your agent:** `npx skills add loopling-ai/script-to-film`, then *Make a film from my-script.fountain, 90 seconds, vertical.* [Script to film](https://github.com/loopling-ai/script-to-film) works in Claude Code, Codex and Cursor, and from your terminal.
+
+**From your code:**
+
 ```bash
 curl https://loopling.ai/v1/films \
   -H "Authorization: Bearer $LOOPLING_API_KEY" \
@@ -51,6 +55,10 @@ Billed per delivered second, rounded up to the cent once per clip. A failed gene
 
 ### One clip
 
+**From your agent:** the [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp) for Claude, Claude Code, Codex, Cursor and Gemini CLI. Sign in with your browser, no API key.
+
+**From your code:**
+
 ```bash
 curl https://loopling.ai/v1/video/generations \
   -H "Authorization: Bearer $LOOPLING_API_KEY" \
@@ -73,7 +81,9 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | Repository | What it is |
 | --- | --- |
 | [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | loopling 1.1: your script or a brief in, the finished film back |
+| [script-to-film](https://github.com/loopling-ai/script-to-film) | A script file in, the finished film out: a skill for your agent, and a command for your terminal |
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
+| [video-generation-mcp](https://github.com/loopling-ai/video-generation-mcp) | Clips from Claude, Claude Code, Codex, Cursor or Gemini CLI, with no API key |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5 and 2.5 Flash: text, frames or references to video, up to 30 s and 4K |
