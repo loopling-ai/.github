@@ -1,11 +1,11 @@
 ## loopling
 
 **Video models make shots. loopling 1.1 makes the film.**
-One API key for both: the finished film from one brief, or any video model below by the second.
+One API key for both: the finished film from your script or a brief, or any video model below by the second.
 
 [Get a key](https://loopling.ai/developers/keys) · [Docs](https://loopling.ai/developers/docs) · [Prices](https://loopling.ai/developers/pricing) · [Models as JSON](https://loopling.ai/v1/models) · [llms.txt](https://loopling.ai/llms.txt)
 
-### loopling 1.1: one brief in, the finished film back
+### loopling 1.1: your script or a brief in, the finished film back
 
 <a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated short film made with loopling 1.1"></a>
 
@@ -66,13 +66,13 @@ curl https://loopling.ai/v1/video/generations \
 
 The answer is `202` with a `vgen_…` id. Poll `GET /v1/video/generations/{id}` until it reads `succeeded`, then download the MP4. A key needs one completed top-up: [Quickstart](https://loopling.ai/developers/docs/quickstart).
 
-Code for OpenAI's video API or OpenRouter's runs here too. Change the address, the key and the model: [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api).
+Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the Seedance API runs here with its address and key changed, and from Sora the model too: [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api).
 
 ### Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | loopling 1.1: one brief in, the finished film back |
+| [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | loopling 1.1: your script or a brief in, the finished film back |
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
@@ -84,7 +84,7 @@ Code for OpenAI's video API or OpenRouter's runs here too. Change the address, t
 | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
 | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
 | [pixverse-v7-api](https://github.com/loopling-ai/pixverse-v7-api) | PixVerse V7: up to 60 s and 2K, from text, a first frame or up to 40 references |
-| [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api) | Code written for OpenAI's video API or OpenRouter's: three lines change, and it runs on any video model above |
+| [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api) | Keep code written for the Sora API, OpenRouter, Replicate or fal: change the address and the key |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one 1K or 2K image |
 | [seedream-api](https://github.com/loopling-ai/seedream-api) | Seedream 5.5, 5.0 Pro, 5.0 Flash, 5.0 Lite and 4.5: ByteDance's image models, from a prompt or up to 10 images, up to 4K |
