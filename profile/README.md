@@ -38,7 +38,7 @@ curl https://loopling.ai/v1/films \
 | Seedance 2.6 | `seedance-2.6` | – | $0.1690 | $0.4790 | – | $0.7783 | 4–30 s |
 | Seedance 2.6 Flash | `seedance-2.6-flash` | $0.0384 | $0.0781 | $0.1571 | – | – | 4–30 s |
 | Muse Video 2 | `muse-video-2` | – | $0.0616 | – | – | – | 4–30 s |
-| Kling 4.5 | `kling-4.5` | $0.0377 | – | $0.1516 | – | – | 3–45 s |
+| Kling 4.5 | `kling-4.5` | $0.0295 | – | $0.1398 | – | – | 3–45 s |
 | Kling 4.0 | `kling-4.0` | – | $0.0905 | $0.1355 | – | – | 4–30 s |
 | Seedance 2.0 Mini | `seedance-2.0-mini` | $0.0270 | $0.0582 | – | – | – | 4–15 s |
 | HappyWan | `happywan` | $0.0385 | $0.0770 | $0.1540 | – | – | 2–45 s |
