@@ -55,7 +55,7 @@ Billed per delivered second, rounded up to the cent once per clip. A failed gene
 
 ### One clip
 
-**From your agent:** the [video generation MCP server](https://github.com/loopling-ai/video-generation-mcp) for Claude, Claude Code, Codex, Cursor and Gemini CLI. Sign in with your browser, no API key.
+**From your agent:** the [video and image generation MCP server](https://github.com/loopling-ai/video-generation-mcp) for Claude, Claude Code, Codex, Cursor and Gemini CLI. Sign in with your browser, no API key.
 
 **From your code:**
 
@@ -83,7 +83,7 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | [ai-film-generator-api](https://github.com/loopling-ai/ai-film-generator-api) | loopling 1.1: your script or a brief in, the finished film back |
 | [script-to-film](https://github.com/loopling-ai/script-to-film) | A script file in, the finished film out: a skill for your agent, and a command for your terminal |
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
-| [video-generation-mcp](https://github.com/loopling-ai/video-generation-mcp) | Clips and whole films from Claude, Claude Code, Codex, Cursor or Gemini CLI, with no API key |
+| [video-generation-mcp](https://github.com/loopling-ai/video-generation-mcp) | Clips, images and whole films from Claude, Claude Code, Codex, Cursor or Gemini CLI, with no API key |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5 and 2.5 Flash: text, frames or references to video, up to 30 s and 4K |
