@@ -7,7 +7,7 @@ One API key for both: the finished film from your script or a brief, or any vide
 
 ### loopling 1.1: your script or a brief in, the finished film back
 
-<a href="https://loopling.ai/studio-1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated short film made with loopling 1.1"></a>
+<a href="https://loopling.ai/loopling-1.1"><img src="https://raw.githubusercontent.com/loopling-ai/ai-film-generator-api/main/assets/crossing.webp" width="720" alt="Crossing, a 5-minute animated short film made with loopling 1.1"></a>
 
 **Crossing** · 5:16 · 18 scenes · no lines of dialogue.
 
@@ -24,7 +24,7 @@ curl https://loopling.ai/v1/films \
   -d '{"brief": "Your wish, in your own words.", "seconds": 90, "aspect_ratio": "16:9"}'
 ```
 
-[Watch the films](https://loopling.ai/studio-1) · [Code and examples](https://github.com/loopling-ai/ai-film-generator-api) · [Full guide](https://loopling.ai/developers/docs/films)
+[Watch the films](https://loopling.ai/loopling-1.1) · [Code and examples](https://github.com/loopling-ai/ai-film-generator-api) · [Full guide](https://loopling.ai/developers/docs/films)
 
 **[AI Short Drama Maker](https://github.com/loopling-ai/ai-short-drama-maker).** A series from one file: read each episode's script, say yes, get the finished vertical video, with the same characters in every one.
 
