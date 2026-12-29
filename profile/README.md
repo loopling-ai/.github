@@ -90,7 +90,7 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5 and 2.5 Flash: text, frames or references to video, up to 30 s and 4K |
 | [seedance-2.0-api](https://github.com/loopling-ai/seedance-2.0-api) | Seedance 2.0, 2.0 Fast and 2.0 Mini, the lowest price per second of the family: up to 15 s, and 4K on 2.0 |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
-| [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2: 1080p with sound, from text or references |
+| [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2.5 and MAGI-2: 1080p with sound, from text or up to 70 references |
 | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
 | [kling-4.0-api](https://github.com/loopling-ai/kling-4.0-api) | Kling 4.0: up to 30 s at 720p or 1080p, from text, frames or up to 15 references |
 | [muse-video-2-api](https://github.com/loopling-ai/muse-video-2-api) | Muse Video 2: from text, a first frame or up to 20 reference images, with sound |
