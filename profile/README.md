@@ -98,7 +98,7 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | [openai-compatible-video-api](https://github.com/loopling-ai/openai-compatible-video-api) | Keep code written for the Sora API, OpenRouter, Replicate or fal: change the address and the key |
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one image at 1K, 2K or 4K |
-| [seedream-api](https://github.com/loopling-ai/seedream-api) | Seedream 5.5, 5.0 Pro, 5.0 Flash, 5.0 Lite and 4.5: ByteDance's image models, from a prompt or up to 10 images, up to 4K |
+| [seedream-api](https://github.com/loopling-ai/seedream-api) | Seedream 5.5, 5.0 Pro and 5.0 Flash: ByteDance's image models, from a prompt or up to 10 images, up to 3840 × 2160 |
 | [loopling-plugins](https://github.com/loopling-ai/loopling-plugins) | loopling inside other apps: Hermes Agent, OhMyGame, and any app that takes a remote MCP server |
 
 Each model repository has the price per second or per image, what the model takes, and a quickstart in curl, Python and Node.
