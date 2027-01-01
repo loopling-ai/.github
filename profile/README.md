@@ -102,8 +102,9 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | [comfyui-loopling-video](https://github.com/loopling-ai/comfyui-loopling-video) | ComfyUI nodes for every video model above |
 | [nano-banana-3-api](https://github.com/loopling-ai/nano-banana-3-api) | Nano Banana 3: Google's image model, from a prompt or up to 14 images, one image at 1K, 2K or 4K |
 | [seedream-api](https://github.com/loopling-ai/seedream-api) | Seedream 5.5, 5.0 Pro and 5.0 Flash: ByteDance's image models, from a prompt or up to 10 images, up to 3840 × 2160 |
+| [ace-music-api](https://github.com/loopling-ai/ace-music-api) | ACE Music v1 and v1.1 Preview: two songs an order from a style and your lyrics, v1.1 from a score of your own too, as MP3, WAV and MIDI |
 | [loopling-plugins](https://github.com/loopling-ai/loopling-plugins) | loopling inside other apps: Hermes Agent, OhMyGame, and any app that takes a remote MCP server |
 
-Each model repository has the price per second or per image, what the model takes, and a quickstart in curl, Python and Node.
+Each model repository has the price per second, per image or per song, what the model takes, and a quickstart in curl, Python and Node.
 
 loopling is an independent API provider, not affiliated with the models' makers.
