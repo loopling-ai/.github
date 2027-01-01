@@ -87,9 +87,11 @@ Keep the code you have. Code for the Sora API, OpenRouter, Replicate, fal or the
 | [ai-short-drama-maker](https://github.com/loopling-ai/ai-short-drama-maker) | A vertical series from one file, with the same characters in every episode |
 | [video-generation-mcp](https://github.com/loopling-ai/video-generation-mcp) | Clips, images and whole films from Claude, Claude Code, Codex, Cursor or Gemini CLI, with no API key |
 | [seedance-2.6-api](https://github.com/loopling-ai/seedance-2.6-api) | Seedance 2.6 and 2.6 Flash: text, frames or references to video, up to 4K, extend and edit |
+| [seedance-3.0-api](https://github.com/loopling-ai/seedance-3.0-api) | Seedance 3.0: what is known, and the request that will call it. Not out yet |
 | [seedance-api](https://github.com/loopling-ai/seedance-api) | Every Seedance model from 2.0 to 2.6 on one key: which to pick, and the price per second of each |
 | [seedance-2.5-api](https://github.com/loopling-ai/seedance-2.5-api) | Seedance 2.5 and 2.5 Flash: text, frames or references to video, up to 30 s and 4K |
 | [seedance-2.0-api](https://github.com/loopling-ai/seedance-2.0-api) | Seedance 2.0, 2.0 Fast and 2.0 Mini, the lowest price per second of the family: up to 15 s, and 4K on 2.0 |
+| [wan-3.0-api](https://github.com/loopling-ai/wan-3.0-api) | Wan 3.0: up to 15 s at 720p or 1080p, from text, a first frame, a first and a last, or up to 20 references |
 | [happywan-api](https://github.com/loopling-ai/happywan-api) | HappyWan: up to 45 s, 70 references, edit in words |
 | [magi-2-api](https://github.com/loopling-ai/magi-2-api) | MAGI-2.5 and MAGI-2: 1080p with sound, from text or up to 70 references |
 | [kling-4.5-api](https://github.com/loopling-ai/kling-4.5-api) | Kling 4.5: one take up to 45 s with sound, from text or frames |
